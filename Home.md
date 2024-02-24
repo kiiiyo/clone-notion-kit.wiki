@@ -14,3 +14,4 @@ Welcome to the clone-notion-kit wiki!
 ### Misc
 
 - [npm よく使うコマンドまとめ](https://qiita.com/standard-software/items/2ac49a409688733c90e7)
+- [Next.js app router 開発用テンプレート ノーマルバージョン (Storybook Supabase shadcn/ui)](https://qiita.com/masakinihirota/items/3ad7a1564d2b6c56d4db#%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)
